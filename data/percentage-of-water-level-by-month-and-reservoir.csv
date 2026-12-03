@@ -1,0 +1,613 @@
+Year,Reservoir,Period,Mean ,Min. ,Max. 
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,75.2   ,62.6   ,98.8   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,99.6   ,99.0   ,100.0   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,98.5   ,96.4   ,100.0   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,94.5   ,91.5   ,96.7   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),May,88.3   ,84.4   ,91.4   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,88.5   ,85.8   ,92.6   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,91.9   ,90.5   ,98.4   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,98.3   ,96.1   ,99.6   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,93.9   ,88.6   ,98.4   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,87.9   ,85.1   ,90.9   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,83.3   ,80.1   ,84.8   
+2015,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,74.7   ,70.5   ,79.7   
+2015,La Ferme (Capacity 11.52 Mm3),Jan,60.5   ,46.4   ,69.9   
+2015,La Ferme (Capacity 11.52 Mm3),Feb,72.1   ,69.7   ,76.3   
+2015,La Ferme (Capacity 11.52 Mm3),Mar,82.5   ,73.4   ,86.7   
+2015,La Ferme (Capacity 11.52 Mm3),Apr,81.1   ,79.5   ,83.4   
+2015,La Ferme (Capacity 11.52 Mm3),May,80.3   ,78.5   ,80.9   
+2015,La Ferme (Capacity 11.52 Mm3),Jun,80.9   ,78.9   ,83.9   
+2015,La Ferme (Capacity 11.52 Mm3),Jul,84.3   ,82.6   ,85.9   
+2015,La Ferme (Capacity 11.52 Mm3),Aug,82.7   ,79.9   ,85.5   
+2015,La Ferme (Capacity 11.52 Mm3),Sep,75.2   ,67.8   ,79.8   
+2015,La Ferme (Capacity 11.52 Mm3),Oct,63.8   ,59.4   ,68.0   
+2015,La Ferme (Capacity 11.52 Mm3),Nov,59.4   ,56.0   ,61.5   
+2015,La Ferme (Capacity 11.52 Mm3),Dec,54.0   ,52.9   ,55.5   
+2015,Mare Longue (Capacity 6.28 Mm3),Jan,81.1   ,67.7   ,99.8   
+2015,Mare Longue (Capacity 6.28 Mm3),Feb,95.9   ,89.5   ,99.4   
+2015,Mare Longue (Capacity 6.28 Mm3),Mar,98.2   ,92.5   ,100.8   
+2015,Mare Longue (Capacity 6.28 Mm3),Apr,83.6   ,72.8   ,91.7   
+2015,Mare Longue (Capacity 6.28 Mm3),May,60.8   ,49.5   ,72.1   
+2015,Mare Longue (Capacity 6.28 Mm3),Jun,47.8   ,43.5   ,52.5   
+2015,Mare Longue (Capacity 6.28 Mm3),Jul,59.1   ,53.0   ,66.4   
+2015,Mare Longue (Capacity 6.28 Mm3),Aug,58.9   ,52.1   ,65.0   
+2015,Mare Longue (Capacity 6.28 Mm3),Sep,43.1   ,33.6   ,63.4   
+2015,Mare Longue (Capacity 6.28 Mm3),Oct,29.8   ,25.0   ,33.6   
+2015,Mare Longue (Capacity 6.28 Mm3),Nov,24.7   ,21.5   ,26.8   
+2015,Mare Longue (Capacity 6.28 Mm3),Dec,4.9   ,0.0   ,21.2   
+2015,La Nicoliere (Capacity 5.26 Mm3),Jan,99.3   ,95.2   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Feb,96.0   ,84.6   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Mar,100.0   ,99.6   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Apr,97.7   ,88.0   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),May,94.7   ,86.5   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Jun,99.5   ,93.3   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Jul,99.8   ,96.8   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Aug,99.9   ,98.7   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Sep,76.7   ,62.2   ,100.0   
+2015,La Nicoliere (Capacity 5.26 Mm3),Oct,66.9   ,61.8   ,73.2   
+2015,La Nicoliere (Capacity 5.26 Mm3),Nov,64.8   ,63.3   ,66.7   
+2015,La Nicoliere (Capacity 5.26 Mm3),Dec,61.3   ,59.5   ,63.1   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Jan,99.7   ,97.0   ,100.0   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Feb,99.3   ,98.7   ,100.0   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.1   ,98.0   ,100.0   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Apr,98.0   ,94.6   ,100.0   
+2015,Piton du Milieu (Capacity 2.99 Mm3),May,91.5   ,88.6   ,94.6   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Jun,94.8   ,90.6   ,100.0   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Jul,98.8   ,97.7   ,99.7   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Aug,98.0   ,96.3   ,99.7   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Sep,89.2   ,81.3   ,96.0   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Oct,80.2   ,75.6   ,83.9   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Nov,71.6   ,65.9   ,74.9   
+2015,Piton du Milieu (Capacity 2.99 Mm3),Dec,57.3   ,49.8   ,65.2   
+2015,Midlands Dam (Capacity 25.5 Mm3),Jan,78.5   ,60.7   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Feb,99.5   ,99.0   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Mar,99.4   ,98.8   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Apr,99.2   ,98.7   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),May,99.3   ,98.7   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Jun,99.4   ,98.2   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Jul,99.3   ,98.9   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Aug,99.2   ,98.6   ,100.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Sep,97.9   ,93.2   ,99.3   
+2015,Midlands Dam (Capacity 25.5 Mm3),Oct,92.8   ,90.5   ,94.8   
+2015,Midlands Dam (Capacity 25.5 Mm3),Nov,86.8   ,80.9   ,90.0   
+2015,Midlands Dam (Capacity 25.5 Mm3),Dec,71.6   ,63.5   ,79.8   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,70.7   ,68.6   ,72.2   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,82.4   ,70.5   ,88.2   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,87.6   ,85.1   ,89.9   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,90.2   ,83.0   ,96.3   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),May,97.4   ,94.7   ,99.8   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,97.7   ,94.4   ,99.2   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,99.4   ,98.2   ,100.0   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,97.8   ,94.2   ,100.0   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,90.1   ,85.9   ,93.9   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,80.4   ,75.6   ,85.6   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,71.6   ,67.1   ,75.2   
+2016,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,61.8   ,56.2   ,66.7   
+2016,La Ferme (Capacity 11.52 Mm3),Jan,54.4   ,53.0   ,56.3   
+2016,La Ferme (Capacity 11.52 Mm3),Feb,68.9   ,54.8   ,81.3   
+2016,La Ferme (Capacity 11.52 Mm3),Mar,81.1   ,78.5   ,83.8   
+2016,La Ferme (Capacity 11.52 Mm3),Apr,78.5   ,76.1   ,81.0   
+2016,La Ferme (Capacity 11.52 Mm3),May,80.3   ,78.5   ,81.0   
+2016,La Ferme (Capacity 11.52 Mm3),Jun,80.5   ,78.5   ,83.4   
+2016,La Ferme (Capacity 11.52 Mm3),Jul,81.2   ,80.0   ,82.9   
+2016,La Ferme (Capacity 11.52 Mm3),Aug,83.5   ,82.1   ,84.1   
+2016,La Ferme (Capacity 11.52 Mm3),Sep,78.8   ,74.5   ,82.1   
+2016,La Ferme (Capacity 11.52 Mm3),Oct,69.0   ,63.4   ,74.2   
+2016,La Ferme (Capacity 11.52 Mm3),Nov,56.7   ,50.7   ,62.8   
+2016,La Ferme (Capacity 11.52 Mm3),Dec,43.5   ,36.7   ,50.1   
+2016,Mare Longue (Capacity 6.28 Mm3),Jan,7.7   ,0.0   ,15.0   
+2016,Mare Longue (Capacity 6.28 Mm3),Feb,31.9   ,15.4   ,44.7   
+2016,Mare Longue (Capacity 6.28 Mm3),Mar,53.5   ,45.2   ,57.3   
+2016,Mare Longue (Capacity 6.28 Mm3),Apr,68.2   ,57.3   ,79.3   
+2016,Mare Longue (Capacity 6.28 Mm3),May,87.5   ,79.3   ,96.0   
+2016,Mare Longue (Capacity 6.28 Mm3),Jun,99.2   ,96.5   ,100.0   
+2016,Mare Longue (Capacity 6.28 Mm3),Jul,99.7   ,99.4   ,100.0   
+2016,Mare Longue (Capacity 6.28 Mm3),Aug,99.4   ,99.0   ,100.0   
+2016,Mare Longue (Capacity 6.28 Mm3),Sep,98.5   ,98.2   ,98.7   
+2016,Mare Longue (Capacity 6.28 Mm3),Oct,92.2   ,86.3   ,98.1   
+2016,Mare Longue (Capacity 6.28 Mm3),Nov,81.4   ,76.3   ,85.8   
+2016,Mare Longue (Capacity 6.28 Mm3),Dec,70.6   ,64.3   ,76.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Jan,65.5   ,61.4   ,78.9   
+2016,La Nicoliere (Capacity 5.26 Mm3),Feb,93.8   ,81.2   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Mar,99.1   ,94.3   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Apr,96.6   ,88.2   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),May,99.9   ,99.2   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Jun,99.3   ,96.4   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Jul,100.0   ,99.8   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Aug,98.3   ,88.8   ,100.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Sep,73.1   ,67.7   ,86.9   
+2016,La Nicoliere (Capacity 5.26 Mm3),Oct,57.6   ,48.3   ,67.1   
+2016,La Nicoliere (Capacity 5.26 Mm3),Nov,48.7   ,47.1   ,51.0   
+2016,La Nicoliere (Capacity 5.26 Mm3),Dec,57.6   ,44.7   ,62.9   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Jan,52.2   ,49.8   ,53.5   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Feb,81.9   ,52.2   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.2   ,97.7   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Apr,98.7   ,95.3   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),May,99.3   ,99.0   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Jun,99.5   ,98.7   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Jul,99.6   ,99.0   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Aug,98.8   ,96.3   ,100.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Sep,90.2   ,84.3   ,96.0   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Oct,77.1   ,70.2   ,83.6   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Nov,64.1   ,57.2   ,69.9   
+2016,Piton du Milieu (Capacity 2.99 Mm3),Dec,53.4   ,48.8   ,56.5   
+2016,Midlands Dam (Capacity 25.5 Mm3),Jan,64.4   ,61.1   ,66.3   
+2016,Midlands Dam (Capacity 25.5 Mm3),Feb,75.9   ,59.2   ,90.2   
+2016,Midlands Dam (Capacity 25.5 Mm3),Mar,97.3   ,90.5   ,99.4   
+2016,Midlands Dam (Capacity 25.5 Mm3),Apr,99.3   ,98.7   ,100.0   
+2016,Midlands Dam (Capacity 25.5 Mm3),May,99.1   ,98.5   ,100.0   
+2016,Midlands Dam (Capacity 25.5 Mm3),Jun,99.2   ,98.4   ,100.0   
+2016,Midlands Dam (Capacity 25.5 Mm3),Jul,99.2   ,98.1   ,100.0   
+2016,Midlands Dam (Capacity 25.5 Mm3),Aug,99.1   ,98.3   ,100.0   
+2016,Midlands Dam (Capacity 25.5 Mm3),Sep,95.9   ,90.9   ,99.4   
+2016,Midlands Dam (Capacity 25.5 Mm3),Oct,84.2   ,76.7   ,94.0   
+2016,Midlands Dam (Capacity 25.5 Mm3),Nov,68.7   ,60.5   ,76.1   
+2016,Midlands Dam (Capacity 25.5 Mm3),Dec,55.3   ,49.2   ,59.8   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,51.4   ,47.7   ,56.4   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,61.1   ,46.9   ,66.6   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,66.9   ,64.0   ,70.5   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,71.3   ,69.2   ,74.3   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),May,97.9   ,81.0   ,100.0   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,97.5   ,95.4   ,99.4   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,95.0   ,93.4   ,96.3   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,98.2   ,96.7   ,99.8   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,92.0   ,87.2   ,97.3   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,80.9   ,74.8   ,86.7   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,71.7   ,66.7   ,75.5   
+2017,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,60.0   ,54.2   ,66.2   
+2017,La Ferme (Capacity 11.52 Mm3),Jan,32.3   ,28.7   ,37.1   
+2017,La Ferme (Capacity 11.52 Mm3),Feb,45.9   ,29.8   ,57.4   
+2017,La Ferme (Capacity 11.52 Mm3),Mar,66.4   ,57.4   ,76.7   
+2017,La Ferme (Capacity 11.52 Mm3),Apr,79.3   ,76.3   ,81.0   
+2017,La Ferme (Capacity 11.52 Mm3),May,82.9   ,80.9   ,85.9   
+2017,La Ferme (Capacity 11.52 Mm3),Jun,84.6   ,81.1   ,87.2   
+2017,La Ferme (Capacity 11.52 Mm3),Jul,74.7   ,70.6   ,81.0   
+2017,La Ferme (Capacity 11.52 Mm3),Aug,68.4   ,65.9   ,71.0   
+2017,La Ferme (Capacity 11.52 Mm3),Sep,61.4   ,58.2   ,65.7   
+2017,La Ferme (Capacity 11.52 Mm3),Oct,54.2   ,49.2   ,58.7   
+2017,La Ferme (Capacity 11.52 Mm3),Nov,42.8   ,36.9   ,49.0   
+2017,La Ferme (Capacity 11.52 Mm3),Dec,31.9   ,28.6   ,36.7   
+2017,Mare Longue (Capacity 6.28 Mm3),Jan,60.0   ,55.9   ,64.8   
+2017,Mare Longue (Capacity 6.28 Mm3),Feb,74.6   ,57.5   ,81.4   
+2017,Mare Longue (Capacity 6.28 Mm3),Mar,84.4   ,79.3   ,89.0   
+2017,Mare Longue (Capacity 6.28 Mm3),Apr,89.8   ,87.6   ,93.6   
+2017,Mare Longue (Capacity 6.28 Mm3),May,97.2   ,52.2   ,100.0   
+2017,Mare Longue (Capacity 6.28 Mm3),Jun,96.2   ,93.8   ,97.8   
+2017,Mare Longue (Capacity 6.28 Mm3),Jul,93.4   ,91.7   ,94.7   
+2017,Mare Longue (Capacity 6.28 Mm3),Aug,97.0   ,93.6   ,99.5   
+2017,Mare Longue (Capacity 6.28 Mm3),Sep,93.5   ,89.5   ,97.8   
+2017,Mare Longue (Capacity 6.28 Mm3),Oct,83.8   ,78.8   ,89.0   
+2017,Mare Longue (Capacity 6.28 Mm3),Nov,74.9   ,70.7   ,78.8   
+2017,Mare Longue (Capacity 6.28 Mm3),Dec,65.5   ,61.1   ,70.4   
+2017,La Nicoliere (Capacity 5.26 Mm3),Jan,60.6   ,56.1   ,64.6   
+2017,La Nicoliere (Capacity 5.26 Mm3),Feb,85.7   ,61.6   ,99.4   
+2017,La Nicoliere (Capacity 5.26 Mm3),Mar,93.2   ,83.3   ,100.0   
+2017,La Nicoliere (Capacity 5.26 Mm3),Apr,100.0   ,99.4   ,100.0   
+2017,La Nicoliere (Capacity 5.26 Mm3),May,99.9   ,97.5   ,100.0   
+2017,La Nicoliere (Capacity 5.26 Mm3),Jun,98.2   ,90.3   ,100.0   
+2017,La Nicoliere (Capacity 5.26 Mm3),Jul,85.4   ,74.1   ,93.3   
+2017,La Nicoliere (Capacity 5.26 Mm3),Aug,93.5   ,83.3   ,100.0   
+2017,La Nicoliere (Capacity 5.26 Mm3),Sep,80.4   ,61.2   ,100.0   
+2017,La Nicoliere (Capacity 5.26 Mm3),Oct,48.9   ,37.8   ,59.5   
+2017,La Nicoliere (Capacity 5.26 Mm3),Nov,38.7   ,36.7   ,41.6   
+2017,La Nicoliere (Capacity 5.26 Mm3),Dec,35.6   ,31.9   ,39.9   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Jan,42.4   ,37.8   ,48.2   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Feb,84.7   ,42.1   ,100.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.4   ,98.3   ,100.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Apr,99.3   ,98.7   ,100.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),May,99.5   ,98.3   ,100.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Jun,99.1   ,97.7   ,100.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Jul,98.9   ,97.7   ,99.7   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Aug,99.4   ,98.7   ,100.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Sep,94.5   ,90.6   ,99.0   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Oct,83.3   ,76.6   ,90.3   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Nov,73.6   ,71.6   ,76.9   
+2017,Piton du Milieu (Capacity 2.99 Mm3),Dec,66.0   ,62.5   ,71.2   
+2017,Midlands Dam (Capacity 25.5 Mm3),Jan,41.6   ,36.3   ,48.7   
+2017,Midlands Dam (Capacity 25.5 Mm3),Feb,56.2   ,37.5   ,65.2   
+2017,Midlands Dam (Capacity 25.5 Mm3),Mar,72.9   ,65.3   ,80.7   
+2017,Midlands Dam (Capacity 25.5 Mm3),Apr,88.5   ,81.1   ,96.8   
+2017,Midlands Dam (Capacity 25.5 Mm3),May,99.6   ,98.9   ,100.0   
+2017,Midlands Dam (Capacity 25.5 Mm3),Jun,99.3   ,98.9   ,100.0   
+2017,Midlands Dam (Capacity 25.5 Mm3),Jul,99.4   ,98.9   ,100.0   
+2017,Midlands Dam (Capacity 25.5 Mm3),Aug,99.4   ,99.1   ,100.0   
+2017,Midlands Dam (Capacity 25.5 Mm3),Sep,98.7   ,96.3   ,99.3   
+2017,Midlands Dam (Capacity 25.5 Mm3),Oct,87.2   ,78.5   ,95.9   
+2017,Midlands Dam (Capacity 25.5 Mm3),Nov,73.5   ,70.5   ,78.1   
+2017,Midlands Dam (Capacity 25.5 Mm3),Dec,60.2   ,49.0   ,70.0   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,82.2   ,53.3   ,100.0   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,98.8   ,97.1   ,100.0   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,97.8   ,96.5   ,99.4   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,99.2   ,97.1   ,100.0   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),May,95.1   ,92.5   ,98.3   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,88.4   ,86.0   ,92.0   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,91.3   ,86.5   ,94.9   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,88.8   ,83.7   ,94.3   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,84.1   ,80.3   ,86.7   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,74.2   ,67.7   ,79.9   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,61.9   ,57.7   ,67.4   
+2018,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,57.7   ,54.2   ,60.8   
+2018,La Ferme (Capacity 11.52 Mm3),Jan,58.3   ,28.9   ,77.8   
+2018,La Ferme (Capacity 11.52 Mm3),Feb,82.9   ,75.3   ,90.6   
+2018,La Ferme (Capacity 11.52 Mm3),Mar,85.9   ,80.9   ,90.6   
+2018,La Ferme (Capacity 11.52 Mm3),Apr,78.2   ,76.7   ,80.5   
+2018,La Ferme (Capacity 11.52 Mm3),May,75.4   ,75.1   ,76.1   
+2018,La Ferme (Capacity 11.52 Mm3),Jun,72.7   ,68.7   ,75.9   
+2018,La Ferme (Capacity 11.52 Mm3),Jul,67.6   ,66.7   ,68.7   
+2018,La Ferme (Capacity 11.52 Mm3),Aug,61.1   ,54.9   ,66.8   
+2018,La Ferme (Capacity 11.52 Mm3),Sep,52.1   ,46.2   ,54.5   
+2018,La Ferme (Capacity 11.52 Mm3),Oct,40.0   ,34.7   ,45.7   
+2018,La Ferme (Capacity 11.52 Mm3),Nov,30.8   ,27.7   ,34.5   
+2018,La Ferme (Capacity 11.52 Mm3),Dec,37.0   ,32.5   ,46.2   
+2018,Mare Longue (Capacity 6.28 Mm3),Jan,86.6   ,60.5   ,100.0   
+2018,Mare Longue (Capacity 6.28 Mm3),Feb,99.7   ,99.0   ,100.0   
+2018,Mare Longue (Capacity 6.28 Mm3),Mar,99.4   ,98.6   ,100.0   
+2018,Mare Longue (Capacity 6.28 Mm3),Apr,99.5   ,98.2   ,100.0   
+2018,Mare Longue (Capacity 6.28 Mm3),May,96.5   ,94.3   ,99.2   
+2018,Mare Longue (Capacity 6.28 Mm3),Jun,91.8   ,89.5   ,94.6   
+2018,Mare Longue (Capacity 6.28 Mm3),Jul,95.6   ,89.8   ,99.4   
+2018,Mare Longue (Capacity 6.28 Mm3),Aug,94.3   ,90.1   ,98.6   
+2018,Mare Longue (Capacity 6.28 Mm3),Sep,90.3   ,87.4   ,92.2   
+2018,Mare Longue (Capacity 6.28 Mm3),Oct,82.7   ,78.0   ,87.1   
+2018,Mare Longue (Capacity 6.28 Mm3),Nov,73.6   ,70.2   ,77.7   
+2018,Mare Longue (Capacity 6.28 Mm3),Dec,72.2   ,69.4   ,75.6   
+2018,La Nicoliere (Capacity 5.26 Mm3),Jan,87.2   ,42.8   ,100.0   
+2018,La Nicoliere (Capacity 5.26 Mm3),Feb,96.8   ,93.2   ,100.0   
+2018,La Nicoliere (Capacity 5.26 Mm3),Mar,99.3   ,92.6   ,100.0   
+2018,La Nicoliere (Capacity 5.26 Mm3),Apr,98.6   ,88.4   ,100.0   
+2018,La Nicoliere (Capacity 5.26 Mm3),May,80.5   ,71.7   ,100.0   
+2018,La Nicoliere (Capacity 5.26 Mm3),Jun,66.7   ,64.8   ,70.3   
+2018,La Nicoliere (Capacity 5.26 Mm3),Jul,85.8   ,67.1   ,98.7   
+2018,La Nicoliere (Capacity 5.26 Mm3),Aug,75.0   ,60.6   ,96.4   
+2018,La Nicoliere (Capacity 5.26 Mm3),Sep,66.6   ,60.1   ,71.9   
+2018,La Nicoliere (Capacity 5.26 Mm3),Oct,47.3   ,44.1   ,58.9   
+2018,La Nicoliere (Capacity 5.26 Mm3),Nov,48.6   ,45.6   ,59.5   
+2018,La Nicoliere (Capacity 5.26 Mm3),Dec,59.6   ,55.5   ,63.9   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Jan,95.7   ,62.2   ,100.0   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Feb,99.6   ,99.0   ,100.0   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.8   ,99.3   ,100.0   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Apr,99.7   ,99.3   ,100.0   
+2018,Piton du Milieu (Capacity 2.99 Mm3),May,96.9   ,94.3   ,99.3   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Jun,88.5   ,83.3   ,94.0   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Jul,85.7   ,82.3   ,88.0   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Aug,81.2   ,74.2   ,87.3   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Sep,77.0   ,73.2   ,79.9   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Oct,66.8   ,59.5   ,73.2   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Nov,54.3   ,48.2   ,63.9   
+2018,Piton du Milieu (Capacity 2.99 Mm3),Dec,73.1   ,63.9   ,99.7   
+2018,Midlands Dam (Capacity 25.5 Mm3),Jan,81.8   ,47.6   ,100.0   
+2018,Midlands Dam (Capacity 25.5 Mm3),Feb,99.7   ,99.1   ,100.0   
+2018,Midlands Dam (Capacity 25.5 Mm3),Mar,99.7   ,99.1   ,100.0   
+2018,Midlands Dam (Capacity 25.5 Mm3),Apr,99.7   ,98.9   ,100.0   
+2018,Midlands Dam (Capacity 25.5 Mm3),May,98.2   ,97.1   ,98.9   
+2018,Midlands Dam (Capacity 25.5 Mm3),Jun,93.1   ,88.2   ,97.6   
+2018,Midlands Dam (Capacity 25.5 Mm3),Jul,86.0   ,84.4   ,88.2   
+2018,Midlands Dam (Capacity 25.5 Mm3),Aug,80.9   ,75.5   ,84.4   
+2018,Midlands Dam (Capacity 25.5 Mm3),Sep,73.2   ,69.3   ,75.3   
+2018,Midlands Dam (Capacity 25.5 Mm3),Oct,60.9   ,51.5   ,68.9   
+2018,Midlands Dam (Capacity 25.5 Mm3),Nov,44.7   ,40.0   ,51.0   
+2018,Midlands Dam (Capacity 25.5 Mm3),Dec,50.6   ,47.3   ,59.0   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,55.3   ,50.9   ,59.3   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,57.4   ,55.5   ,60.3   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,56.2   ,54.3   ,59.6   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,65.9   ,53.0   ,72.5   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),May,72.9   ,71.2   ,74.4   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,76.3   ,72.5   ,81.7   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,83.0   ,79.1   ,99.6   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,99.5   ,98.6   ,100.0   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,96.1   ,93.7   ,98.9   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,95.6   ,91.4   ,98.5   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,86.8   ,82.1   ,90.9   
+2019,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,77.1   ,72.9   ,94.9   
+2019,La Ferme (Capacity 11.52 Mm3),Jan,45.5   ,42.7   ,48.4   
+2019,La Ferme (Capacity 11.52 Mm3),Feb,51.0   ,46.0   ,57.2   
+2019,La Ferme (Capacity 11.52 Mm3),Mar,59.1   ,55.3   ,63.5   
+2019,La Ferme (Capacity 11.52 Mm3),Apr,70.5   ,63.4   ,74.8   
+2019,La Ferme (Capacity 11.52 Mm3),May,72.3   ,71.7   ,73.4   
+2019,La Ferme (Capacity 11.52 Mm3),Jun,75.0   ,71.7   ,79.8   
+2019,La Ferme (Capacity 11.52 Mm3),Jul,76.7   ,74.5   ,79.8   
+2019,La Ferme (Capacity 11.52 Mm3),Aug,77.4   ,75.3   ,78.6   
+2019,La Ferme (Capacity 11.52 Mm3),Sep,69.4   ,65.0   ,75.1   
+2019,La Ferme (Capacity 11.52 Mm3),Oct,61.0   ,55.3   ,64.7   
+2019,La Ferme (Capacity 11.52 Mm3),Nov,49.5   ,45.6   ,54.8   
+2019,La Ferme (Capacity 11.52 Mm3),Dec,42.6   ,38.4   ,47.5   
+2019,Mare Longue (Capacity 6.28 Mm3),Jan,73.7   ,70.2   ,76.4   
+2019,Mare Longue (Capacity 6.28 Mm3),Feb,79.3   ,77.2   ,81.7   
+2019,Mare Longue (Capacity 6.28 Mm3),Mar,79.6   ,78.3   ,81.4   
+2019,Mare Longue (Capacity 6.28 Mm3),Apr,89.9   ,77.1   ,96.0   
+2019,Mare Longue (Capacity 6.28 Mm3),May,96.0   ,94.3   ,97.5   
+2019,Mare Longue (Capacity 6.28 Mm3),Jun,97.8   ,95.2   ,99.7   
+2019,Mare Longue (Capacity 6.28 Mm3),Jul,98.4   ,96.5   ,100.0   
+2019,Mare Longue (Capacity 6.28 Mm3),Aug,99.1   ,98.6   ,99.8   
+2019,Mare Longue (Capacity 6.28 Mm3),Sep,97.3   ,95.5   ,98.7   
+2019,Mare Longue (Capacity 6.28 Mm3),Oct,97.8   ,95.1   ,100.0   
+2019,Mare Longue (Capacity 6.28 Mm3),Nov,91.3   ,87.9   ,94.7   
+2019,Mare Longue (Capacity 6.28 Mm3),Dec,84.5   ,81.7   ,100.0   
+2019,La Nicoliere (Capacity 5.26 Mm3),Jan,59.5   ,51.3   ,66.3   
+2019,La Nicoliere (Capacity 5.26 Mm3),Feb,73.6   ,58.0   ,84.6   
+2019,La Nicoliere (Capacity 5.26 Mm3),Mar,74.3   ,66.9   ,85.0   
+2019,La Nicoliere (Capacity 5.26 Mm3),Apr,86.2   ,66.0   ,100.0   
+2019,La Nicoliere (Capacity 5.26 Mm3),May,100.0   ,99.2   ,100.0   
+2019,La Nicoliere (Capacity 5.26 Mm3),Jun,97.8   ,85.9   ,100.0   
+2019,La Nicoliere (Capacity 5.26 Mm3),Jul,79.0   ,73.6   ,86.1   
+2019,La Nicoliere (Capacity 5.26 Mm3),Aug,71.2   ,46.6   ,93.9   
+2019,La Nicoliere (Capacity 5.26 Mm3),Sep,47.4   ,41.3   ,61.8   
+2019,La Nicoliere (Capacity 5.26 Mm3),Oct,71.6   ,61.8   ,74.3   
+2019,La Nicoliere (Capacity 5.26 Mm3),Nov,74.3   ,71.7   ,76.6   
+2019,La Nicoliere (Capacity 5.26 Mm3),Dec,69.9   ,67.1   ,74.7   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Jan,98.2   ,95.0   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Feb,99.3   ,98.0   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Mar,98.9   ,97.7   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Apr,99.5   ,98.0   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),May,98.9   ,97.7   ,99.7   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Jun,99.2   ,98.7   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Jul,98.9   ,97.0   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Aug,99.2   ,98.7   ,100.0   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Sep,96.0   ,92.6   ,98.7   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Oct,96.0   ,90.3   ,99.3   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Nov,85.7   ,80.9   ,91.3   
+2019,Piton du Milieu (Capacity 2.99 Mm3),Dec,79.4   ,74.9   ,100.0   
+2019,Midlands Dam (Capacity 25.5 Mm3),Jan,62.3   ,59.7   ,65.7   
+2019,Midlands Dam (Capacity 25.5 Mm3),Feb,73.1   ,66.1   ,80.7   
+2019,Midlands Dam (Capacity 25.5 Mm3),Mar,83.6   ,81.0   ,86.2   
+2019,Midlands Dam (Capacity 25.5 Mm3),Apr,96.7   ,85.8   ,100.0   
+2019,Midlands Dam (Capacity 25.5 Mm3),May,99.5   ,99.1   ,100.0   
+2019,Midlands Dam (Capacity 25.5 Mm3),Jun,99.4   ,99.1   ,100.0   
+2019,Midlands Dam (Capacity 25.5 Mm3),Jul,99.3   ,98.8   ,100.0   
+2019,Midlands Dam (Capacity 25.5 Mm3),Aug,99.4   ,99.1   ,100.0   
+2019,Midlands Dam (Capacity 25.5 Mm3),Sep,96.4   ,92.4   ,99.5   
+2019,Midlands Dam (Capacity 25.5 Mm3),Oct,90.7   ,84.3   ,93.8   
+2019,Midlands Dam (Capacity 25.5 Mm3),Nov,77.5   ,70.9   ,83.7   
+2019,Midlands Dam (Capacity 25.5 Mm3),Dec,64.8   ,59.7   ,72.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,98.9   ,97.1   ,100.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,99.0   ,97.1   ,100.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,99.2   ,96.8   ,100.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,99.5   ,99.0   ,100.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),May,96.1   ,93.7   ,99.2   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,97.8   ,93.9   ,100.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,98.8   ,96.1   ,100.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,91.2   ,87.9   ,95.8   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,86.8   ,83.2   ,88.6   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,77.1   ,71.2   ,83.0   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,64.3   ,59.4   ,70.3   
+2020,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,61.4   ,56.8   ,67.6   
+2020,La Ferme (Capacity 11.52 Mm3),Jan,53.2   ,43.2   ,56.9   
+2020,La Ferme (Capacity 11.52 Mm3),Feb,49.9   ,47.2   ,53.0   
+2020,La Ferme (Capacity 11.52 Mm3),Mar,60.7   ,53.2   ,68.0   
+2020,La Ferme (Capacity 11.52 Mm3),Apr,63.7   ,63.4   ,64.0   
+2020,La Ferme (Capacity 11.52 Mm3),May,63.3   ,62.3   ,64.1   
+2020,La Ferme (Capacity 11.52 Mm3),Jun,65.0   ,62.6   ,70.4   
+2020,La Ferme (Capacity 11.52 Mm3),Jul,67.7   ,64.8   ,70.6   
+2020,La Ferme (Capacity 11.52 Mm3),Aug,60.0   ,54.9   ,65.0   
+2020,La Ferme (Capacity 11.52 Mm3),Sep,52.6   ,48.6   ,54.8   
+2020,La Ferme (Capacity 11.52 Mm3),Oct,40.2   ,33.0   ,47.9   
+2020,La Ferme (Capacity 11.52 Mm3),Nov,26.7   ,20.9   ,32.2   
+2020,La Ferme (Capacity 11.52 Mm3),Dec,18.7   ,17.0   ,21.1   
+2020,Mare Longue (Capacity 6.28 Mm3),Jan,99.5   ,97.9   ,100.0   
+2020,Mare Longue (Capacity 6.28 Mm3),Feb,99.0   ,97.3   ,100.0   
+2020,Mare Longue (Capacity 6.28 Mm3),Mar,98.9   ,96.8   ,100.0   
+2020,Mare Longue (Capacity 6.28 Mm3),Apr,99.0   ,98.6   ,99.5   
+2020,Mare Longue (Capacity 6.28 Mm3),May,93.8   ,91.2   ,97.9   
+2020,Mare Longue (Capacity 6.28 Mm3),Jun,94.8   ,89.5   ,99.8   
+2020,Mare Longue (Capacity 6.28 Mm3),Jul,97.7   ,94.4   ,99.4   
+2020,Mare Longue (Capacity 6.28 Mm3),Aug,88.7   ,84.1   ,94.1   
+2020,Mare Longue (Capacity 6.28 Mm3),Sep,84.7   ,83.3   ,86.1   
+2020,Mare Longue (Capacity 6.28 Mm3),Oct,79.1   ,75.3   ,83.0   
+2020,Mare Longue (Capacity 6.28 Mm3),Nov,71.0   ,68.0   ,74.8   
+2020,Mare Longue (Capacity 6.28 Mm3),Dec,69.3   ,65.8   ,74.8   
+2020,La Nicoliere (Capacity 5.26 Mm3),Jan,90.8   ,65.4   ,100.0   
+2020,La Nicoliere (Capacity 5.26 Mm3),Feb,94.2   ,82.1   ,100.0   
+2020,La Nicoliere (Capacity 5.26 Mm3),Mar,98.8   ,91.8   ,100.0   
+2020,La Nicoliere (Capacity 5.26 Mm3),Apr,99.9   ,98.3   ,100.0   
+2020,La Nicoliere (Capacity 5.26 Mm3),May,90.5   ,84.6   ,98.7   
+2020,La Nicoliere (Capacity 5.26 Mm3),Jun,89.8   ,83.5   ,99.8   
+2020,La Nicoliere (Capacity 5.26 Mm3),Jul,96.0   ,82.3   ,100.0   
+2020,La Nicoliere (Capacity 5.26 Mm3),Aug,75.7   ,70.5   ,82.1   
+2020,La Nicoliere (Capacity 5.26 Mm3),Sep,73.7   ,68.4   ,78.3   
+2020,La Nicoliere (Capacity 5.26 Mm3),Oct,61.9   ,55.9   ,68.4   
+2020,La Nicoliere (Capacity 5.26 Mm3),Nov,52.3   ,49.0   ,55.5   
+2020,La Nicoliere (Capacity 5.26 Mm3),Dec,71.6   ,52.7   ,90.5   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Jan,99.6   ,99.0   ,100.0   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Feb,99.6   ,99.0   ,100.0   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.7   ,99.3   ,100.0   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Apr,99.6   ,99.0   ,100.0   
+2020,Piton du Milieu (Capacity 2.99 Mm3),May,96.8   ,95.0   ,99.3   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Jun,97.0   ,93.0   ,100.0   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Jul,98.7   ,96.3   ,99.7   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Aug,90.0   ,85.3   ,96.0   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Sep,84.6   ,81.6   ,86.3   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Oct,74.9   ,68.9   ,81.6   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Nov,62.5   ,56.5   ,67.9   
+2020,Piton du Milieu (Capacity 2.99 Mm3),Dec,62.7   ,54.5   ,76.9   
+2020,Midlands Dam (Capacity 25.5 Mm3),Jan,81.9   ,73.2   ,87.6   
+2020,Midlands Dam (Capacity 25.5 Mm3),Feb,96.3   ,87.8   ,100.0   
+2020,Midlands Dam (Capacity 25.5 Mm3),Mar,99.6   ,98.7   ,100.0   
+2020,Midlands Dam (Capacity 25.5 Mm3),Apr,98.7   ,98.1   ,99.4   
+2020,Midlands Dam (Capacity 25.5 Mm3),May,97.2   ,95.2   ,99.1   
+2020,Midlands Dam (Capacity 25.5 Mm3),Jun,95.5   ,91.8   ,100.0   
+2020,Midlands Dam (Capacity 25.5 Mm3),Jul,98.6   ,96.2   ,100.0   
+2020,Midlands Dam (Capacity 25.5 Mm3),Aug,88.6   ,82.2   ,95.7   
+2020,Midlands Dam (Capacity 25.5 Mm3),Sep,79.8   ,75.2   ,82.2   
+2020,Midlands Dam (Capacity 25.5 Mm3),Oct,65.8   ,57.0   ,74.7   
+2020,Midlands Dam (Capacity 25.5 Mm3),Nov,47.6   ,40.2   ,55.7   
+2020,Midlands Dam (Capacity 25.5 Mm3),Dec,41.6   ,36.2   ,49.1   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Jan,89.4   ,79.2   ,93.6   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Feb,95.7   ,93.4   ,97.0   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Mar,98.7   ,96.8   ,100.0   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Apr,99.0   ,98.4   ,100.0   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),May,94.2   ,90.8   ,97.7   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Jun,86.4   ,85.0   ,89.3   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Jul,84.7   ,83.7   ,85.9   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Aug,80.3   ,75.7   ,83.5   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Sep,69.0   ,62.8   ,75.4   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Oct,56.1   ,49.4   ,62.5   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Nov,42.5   ,36.3   ,48.6   
+2020,Bagatelle Dam (Capacity 14.76 Mm3),Dec,34.9   ,32.9   ,35.9   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,70.7   ,68.2   ,73.3   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,67.6   ,63.3   ,70.3   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,64.2   ,60.4   ,67.7   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,78.5   ,68.6   ,100.0   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),May,98.3   ,96.3   ,100.0   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,98.5   ,95.1   ,100.0   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,99.3   ,97.8   ,100.0   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,98.4   ,95.4   ,100.0   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,97.5   ,94.9   ,99.8   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,93.5   ,90.7   ,95.1   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,83.3   ,76.0   ,89.9   
+2021,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,69.2   ,65.3   ,75.6   
+2021,La Ferme (Capacity 11.52 Mm3),Jan,29.8   ,22.0   ,35.2   
+2021,La Ferme (Capacity 11.52 Mm3),Feb,37.4   ,36.3   ,38.5   
+2021,La Ferme (Capacity 11.52 Mm3),Mar,37.6   ,35.2   ,41.7   
+2021,La Ferme (Capacity 11.52 Mm3),Apr,57.3   ,42.9   ,69.9   
+2021,La Ferme (Capacity 11.52 Mm3),May,70.5   ,68.0   ,73.1   
+2021,La Ferme (Capacity 11.52 Mm3),Jun,71.3   ,70.9   ,71.7   
+2021,La Ferme (Capacity 11.52 Mm3),Jul,72.3   ,71.4   ,73.5   
+2021,La Ferme (Capacity 11.52 Mm3),Aug,73.5   ,71.4   ,75.3   
+2021,La Ferme (Capacity 11.52 Mm3),Sep,75.5   ,71.5   ,77.6   
+2021,La Ferme (Capacity 11.52 Mm3),Oct,76.4   ,73.5   ,77.6   
+2021,La Ferme (Capacity 11.52 Mm3),Nov,67.5   ,61.4   ,72.9   
+2021,La Ferme (Capacity 11.52 Mm3),Dec,55.7   ,52.9   ,60.9   
+2021,Mare Longue (Capacity 6.28 Mm3),Jan,79.9   ,75.8   ,82.2   
+2021,Mare Longue (Capacity 6.28 Mm3),Feb,79.5   ,77.5   ,80.4   
+2021,Mare Longue (Capacity 6.28 Mm3),Mar,81.2   ,78.8   ,86.1   
+2021,Mare Longue (Capacity 6.28 Mm3),Apr,93.4   ,86.9   ,100.0   
+2021,Mare Longue (Capacity 6.28 Mm3),May,99.2   ,98.2   ,100.0   
+2021,Mare Longue (Capacity 6.28 Mm3),Jun,99.0   ,97.8   ,100.0   
+2021,Mare Longue (Capacity 6.28 Mm3),Jul,99.1   ,97.9   ,100.0   
+2021,Mare Longue (Capacity 6.28 Mm3),Aug,98.9   ,96.8   ,100.0   
+2021,Mare Longue (Capacity 6.28 Mm3),Sep,98.0   ,96.5   ,99.8   
+2021,Mare Longue (Capacity 6.28 Mm3),Oct,95.7   ,94.1   ,96.8   
+2021,Mare Longue (Capacity 6.28 Mm3),Nov,88.5   ,83.0   ,93.5   
+2021,Mare Longue (Capacity 6.28 Mm3),Dec,77.9   ,74.5   ,82.6   
+2021,La Nicoliere (Capacity 5.26 Mm3),Jan,98.6   ,92.4   ,100.0   
+2021,La Nicoliere (Capacity 5.26 Mm3),Feb,89.2   ,82.1   ,99.0   
+2021,La Nicoliere (Capacity 5.26 Mm3),Mar,74.7   ,69.2   ,81.7   
+2021,La Nicoliere (Capacity 5.26 Mm3),Apr,91.2   ,76.0   ,100.0   
+2021,La Nicoliere (Capacity 5.26 Mm3),May,99.3   ,92.4   ,100.0   
+2021,La Nicoliere (Capacity 5.26 Mm3),Jun,87.8   ,83.8   ,91.8   
+2021,La Nicoliere (Capacity 5.26 Mm3),Jul,97.7   ,92.4   ,100.0   
+2021,La Nicoliere (Capacity 5.26 Mm3),Aug,94.8   ,77.4   ,100.0   
+2021,La Nicoliere (Capacity 5.26 Mm3),Sep,88.0   ,80.6   ,93.2   
+2021,La Nicoliere (Capacity 5.26 Mm3),Oct,77.1   ,69.4   ,84.6   
+2021,La Nicoliere (Capacity 5.26 Mm3),Nov,63.8   ,60.1   ,69.2   
+2021,La Nicoliere (Capacity 5.26 Mm3),Dec,64.4   ,60.3   ,78.3   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Jan,90.4   ,77.6   ,99.0   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Feb,99.0   ,98.3   ,99.3   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.1   ,98.0   ,100.0   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Apr,99.8   ,99.3   ,100.0   
+2021,Piton du Milieu (Capacity 2.99 Mm3),May,98.8   ,97.0   ,100.0   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Jun,98.4   ,96.0   ,99.7   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Jul,99.3   ,98.3   ,100.0   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Aug,99.1   ,97.7   ,100.0   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Sep,98.6   ,97.0   ,99.7   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Oct,97.5   ,95.3   ,99.3   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Nov,87.0   ,78.6   ,94.6   
+2021,Piton du Milieu (Capacity 2.99 Mm3),Dec,70.2   ,64.9   ,77.9   
+2021,Midlands Dam (Capacity 25.5 Mm3),Jan,56.6   ,49.6   ,63.4   
+2021,Midlands Dam (Capacity 25.5 Mm3),Feb,67.6   ,63.9   ,70.2   
+2021,Midlands Dam (Capacity 25.5 Mm3),Mar,76.1   ,70.8   ,88.8   
+2021,Midlands Dam (Capacity 25.5 Mm3),Apr,96.9   ,89.6   ,100.0   
+2021,Midlands Dam (Capacity 25.5 Mm3),May,99.2   ,98.5   ,100.0   
+2021,Midlands Dam (Capacity 25.5 Mm3),Jun,99.2   ,98.5   ,100.0   
+2021,Midlands Dam (Capacity 25.5 Mm3),Jul,99.5   ,98.9   ,100.0   
+2021,Midlands Dam (Capacity 25.5 Mm3),Aug,99.2   ,98.8   ,100.0   
+2021,Midlands Dam (Capacity 25.5 Mm3),Sep,99.1   ,98.8   ,99.7   
+2021,Midlands Dam (Capacity 25.5 Mm3),Oct,99.1   ,98.1   ,100.0   
+2021,Midlands Dam (Capacity 25.5 Mm3),Nov,89.3   ,79.0   ,97.8   
+2021,Midlands Dam (Capacity 25.5 Mm3),Dec,67.1   ,58.4   ,78.1   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Jan,38.3   ,35.9   ,41.1   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Feb,40.4   ,39.7   ,41.2   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Mar,40.3   ,38.8   ,43.5   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Apr,57.0   ,45.5   ,85.0   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),May,96.1   ,90.5   ,97.7   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Jun,97.4   ,97.0   ,97.8   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Jul,98.3   ,97.0   ,100.0   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Aug,99.4   ,98.1   ,100.0   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Sep,99.2   ,98.0   ,100.0   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Oct,96.1   ,94.2   ,97.8   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Nov,89.1   ,83.7   ,93.9   
+2021,Bagatelle Dam (Capacity 14.76 Mm3),Dec,78.0   ,74.6   ,83.3   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Jan,69.4   ,63.2   ,74.4   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Feb,97.3   ,72.5   ,100.0   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Mar,99.7   ,98.2   ,100.0   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Apr,99.8   ,98.6   ,100.0   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),May,98.5   ,97.6   ,99.4   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Jun,98.5   ,97.3   ,100.0   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Jul,98.4   ,96.9   ,99.7   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Aug,94.2   ,88.2   ,98.6   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Sep,84.1   ,81.5   ,87.9   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Oct,74.8   ,68.5   ,81.2   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Nov,61.3   ,54.4   ,68.0   
+2022,Mare aux Vacoas (Capacity 25.89 Mm3),Dec,48.7   ,42.1   ,54.0   
+2022,La Ferme (Capacity 11.52 Mm3),Jan,53.4   ,52.9   ,54.3   
+2022,La Ferme (Capacity 11.52 Mm3),Feb,65.4   ,53.0   ,71.9   
+2022,La Ferme (Capacity 11.52 Mm3),Mar,70.8   ,66.1   ,73.5   
+2022,La Ferme (Capacity 11.52 Mm3),Apr,67.4   ,63.2   ,73.1   
+2022,La Ferme (Capacity 11.52 Mm3),May,64.6   ,60.7   ,68.7   
+2022,La Ferme (Capacity 11.52 Mm3),Jun,71.2   ,68.5   ,73.4   
+2022,La Ferme (Capacity 11.52 Mm3),Jul,69.6   ,67.2   ,71.0   
+2022,La Ferme (Capacity 11.52 Mm3),Aug,63.3   ,60.0   ,67.0   
+2022,La Ferme (Capacity 11.52 Mm3),Sep,57.4   ,54.3   ,59.8   
+2022,La Ferme (Capacity 11.52 Mm3),Oct,49.6   ,43.1   ,54.1   
+2022,La Ferme (Capacity 11.52 Mm3),Nov,37.3   ,31.3   ,42.7   
+2022,La Ferme (Capacity 11.52 Mm3),Dec,26.2   ,20.0   ,30.8   
+2022,Mare Longue (Capacity 6.28 Mm3),Jan,76.8   ,72.5   ,81.2   
+2022,Mare Longue (Capacity 6.28 Mm3),Feb,98.1   ,80.1   ,100.0   
+2022,Mare Longue (Capacity 6.28 Mm3),Mar,99.6   ,98.6   ,100.0   
+2022,Mare Longue (Capacity 6.28 Mm3),Apr,99.7   ,99.2   ,100.0   
+2022,Mare Longue (Capacity 6.28 Mm3),May,99.2   ,98.1   ,99.8   
+2022,Mare Longue (Capacity 6.28 Mm3),Jun,98.8   ,97.9   ,99.7   
+2022,Mare Longue (Capacity 6.28 Mm3),Jul,99.3   ,98.6   ,100.0   
+2022,Mare Longue (Capacity 6.28 Mm3),Aug,96.2   ,92.2   ,99.0   
+2022,Mare Longue (Capacity 6.28 Mm3),Sep,89.7   ,88.1   ,92.0   
+2022,Mare Longue (Capacity 6.28 Mm3),Oct,83.6   ,78.8   ,88.2   
+2022,Mare Longue (Capacity 6.28 Mm3),Nov,73.8   ,68.5   ,78.5   
+2022,Mare Longue (Capacity 6.28 Mm3),Dec,64.7   ,60.2   ,68.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Jan,93.6   ,81.2   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Feb,93.9   ,88.8   ,97.7   
+2022,La Nicoliere (Capacity 5.26 Mm3),Mar,99.4   ,95.2   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Apr,100.0   ,99.6   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),May,99.8   ,98.3   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Jun,96.6   ,88.8   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Jul,92.8   ,84.0   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Aug,87.6   ,70.2   ,100.0   
+2022,La Nicoliere (Capacity 5.26 Mm3),Sep,60.7   ,54.9   ,70.2   
+2022,La Nicoliere (Capacity 5.26 Mm3),Oct,45.0   ,39.4   ,55.5   
+2022,La Nicoliere (Capacity 5.26 Mm3),Nov,47.1   ,45.2   ,50.4   
+2022,La Nicoliere (Capacity 5.26 Mm3),Dec,51.2   ,39.4   ,57.2   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Jan,87.7   ,65.6   ,99.7   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Feb,99.5   ,98.3   ,100.0   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Mar,99.4   ,98.0   ,100.0   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Apr,99.6   ,98.7   ,100.0   
+2022,Piton du Milieu (Capacity 2.99 Mm3),May,98.9   ,98.3   ,99.3   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Jun,98.6   ,97.3   ,100.0   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Jul,97.7   ,96.0   ,99.3   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Aug,95.4   ,90.3   ,98.7   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Sep,85.8   ,82.9   ,89.3   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Oct,75.8   ,68.6   ,82.6   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Nov,60.6   ,51.2   ,68.2   
+2022,Piton du Milieu (Capacity 2.99 Mm3),Dec,43.6   ,35.8   ,50.8   
+2022,Midlands Dam (Capacity 25.5 Mm3),Jan,65.1   ,55.3   ,72.4   
+2022,Midlands Dam (Capacity 25.5 Mm3),Feb,94.7   ,72.3   ,100.0   
+2022,Midlands Dam (Capacity 25.5 Mm3),Mar,99.5   ,98.7   ,100.0   
+2022,Midlands Dam (Capacity 25.5 Mm3),Apr,99.7   ,99.0   ,100.0   
+2022,Midlands Dam (Capacity 25.5 Mm3),May,99.1   ,98.6   ,99.6   
+2022,Midlands Dam (Capacity 25.5 Mm3),Jun,99.2   ,98.7   ,100.0   
+2022,Midlands Dam (Capacity 25.5 Mm3),Jul,99.2   ,98.7   ,100.0   
+2022,Midlands Dam (Capacity 25.5 Mm3),Aug,98.6   ,97.3   ,99.1   
+2022,Midlands Dam (Capacity 25.5 Mm3),Sep,93.8   ,90.0   ,97.1   
+2022,Midlands Dam (Capacity 25.5 Mm3),Oct,80.3   ,69.6   ,89.6   
+2022,Midlands Dam (Capacity 25.5 Mm3),Nov,57.8   ,45.6   ,68.9   
+2022,Midlands Dam (Capacity 25.5 Mm3),Dec,34.2   ,25.9   ,44.9   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Jan,81.0   ,74.0   ,87.5   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Feb,99.0   ,86.8   ,100.0   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Mar,99.6   ,98.2   ,100.0   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Apr,99.7   ,98.5   ,100.0   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),May,99.5   ,98.2   ,100.0   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Jun,98.2   ,95.9   ,99.9   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Jul,96.5   ,95.0   ,97.7   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Aug,93.8   ,89.0   ,97.4   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Sep,83.6   ,78.5   ,88.6   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Oct,72.0   ,64.9   ,78.1   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Nov,55.5   ,46.2   ,64.4   
+2022,Bagatelle Dam (Capacity 14.76 Mm3),Dec,37.7   ,30.6   ,45.5   
